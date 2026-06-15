@@ -1,0 +1,6 @@
+{
+  "name": "Aerotive",
+  "description": "Enterprise employee GPS attendance and real-time syncing tool to track check-in and check-out logs off-line and online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
